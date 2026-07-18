@@ -1,0 +1,6 @@
+{
+  "name": "Order At Once",
+  "description": "Premium food & goods multi-store delivery app. Order from several restaurants or stores at once, and have them all picked up and delivered as one.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
